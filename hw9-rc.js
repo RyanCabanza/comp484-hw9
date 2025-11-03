@@ -135,5 +135,105 @@ hasn't expired, granting them access. */
 
 
 // Exercise 14
+var conditionA = true;
+var conditionB = false;
+
+if ((conditionA || conditionB) && !(conditionA && conditionB)) {
+	console.log("Exercise 14: XQR Success");
+} else {
+	console.log("Exercise 14: XQR Fail");
+}
 
 
+// Exercise 15
+var scriptLoadType = "deferred";
+var loadStatus;
+
+if (scriptLoadType === "deferred") {
+	loadStatus = "Non-blocking";
+} else {
+	loadStatus = "Potentially Blocking";
+}
+
+console.log("Exercise 15:");
+console.log("Using if/else: " + loadStatus);
+
+var loadStatusTernary = (scriptLoadType === "deferred")
+	? "Non-blocking"
+	: "Potentially Blocking";
+
+console.log("Using ternary operator: " + loadStatusTernary);
+
+
+/* Set 4 Solutions
+---------------------------------*/
+
+// Exercise 16
+function calculateRenderTime() {
+	// body code will go here
+}
+
+/* This function will calculate the total time taken by a web
+page to render */
+
+
+// Exercise 17
+var date = new Date();
+
+var month = date.getMonth() + 1;
+var day = date.getDate();
+var year = date.getFullYear();
+
+// Ensure double digits for month and day
+if (month < 10) {
+	month = "0" + month;
+}
+
+if (day < 10) {
+	day = "0" + day;
+}
+
+var formattedDate = "Today is " + month + "/" + day + "/" + year;
+
+console.log("Exercise 17: " + formattedDate);
+
+
+// Exercise 18
+var val1 = 20;
+var val2 = "5";
+
+var sumResult = val1 + val2;
+var diffResult = val1 - val2;
+
+console.log("Exercise 18:");
+console.log("sumResult = " + sumResult);
+console.log("diffResult = " + diffResult);
+
+
+/* The + operator has multiple usages in Javascript. When dealing with
+two numeric values, + will return the sum of those values. But when a
+string is involved, + will concatenate the two variables into a single=
+string. (i.e. 20 + "5" -> "205"). The - operator, on the other hand, does
+not have this multi-purpose functionality. */
+
+
+// Exercise 19
+var dataInput = 484;
+
+if (typeof dataInput === "number") {
+	console.log("Exercise 19: Input is numeric")
+} else {
+	dataInput = true;
+	console.log("Exercise 19: New typeof = ", typeof dataInput);
+}
+
+
+// Exercise 20
+var header = document.createElement("h1");
+header.textContent = "Interactive Layer Loaded";
+document.body.appendChild(header);
+
+/* If this script is placed inside the <head> section of an HTML document
+without using the 'defer' or 'async' attributes, it will execute before
+the browser has finished parsing the <body>. This results in the error
+"Cannot set property 'innerHTML' of null". */
